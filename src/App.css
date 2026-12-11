@@ -1,0 +1,159 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.search {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.dark {
+  background: #222;
+  color: #fff;
+}
+.dark .search {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+.bulb-switch {
+  position: fixed;
+  top: 0;
+  right: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 0.15s;
+}
+
+.bulb-switch:active {
+  transform: translateY(10px);
+}
+
+.rope {
+  display: block;
+  width: 3px;
+  height: 70px;
+  background: #8b5a2b;
+}
+
+.bulb {
+  display: block;
+  font-size: 42px;
+  transition: filter 0.3s;
+}
+
+.bulb.on {
+  filter: drop-shadow(0 0 14px gold);
+}
+
+.bulb.off {
+  filter: grayscale(1) brightness(0.6);
+}
+.dark .card {
+  background: #333;
+  color: #fff;
+}
+body:has(.dark) {
+  background: #222;
+}
+.filter {
+  display: block;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.empty {
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 8px;
+  text-align: center;
+}
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1a73e8;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+.detail {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+.detail img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card a {
+  color: inherit;
+  text-decoration: none;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.form-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 420px;
+}
+
+.form-box label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: bold;
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.form-box .btn {
+  margin-top: 16px;
+  width: 100%;
+}
+
+.btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

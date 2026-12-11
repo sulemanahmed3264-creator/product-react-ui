@@ -1,0 +1,8 @@
+export const products = [
+  { id: 1, name: 'Laptop', price: 85000, inStock: true, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuvoiYNIVZVtr7MssW81YynFV0O-czqGKYFAkJGf7-bENR2jP7TBFmgek&s=10', description: '15.6 inch display, 16GB RAM, 512GB SSD.' },
+  { id: 2, name: 'Mobile', price: 45000, inStock: true, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmiv6pVC5S1kxoFl7eMbyT-unwOKWNFSt2_jzAk397cg&s=10', description: '6.5 inch AMOLED screen, 128GB storage, 50MP camera.' },
+  { id: 3, name: 'Headphones', price: 3500, inStock: false, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkoH_R25BHhjgoqlFpunbhfZckXYI-AB04STAxhfleDQ&s=10', description: 'Wireless, noise cancelling, 30 ghante battery.' },
+  { id: 4, name: 'Tablet', price: 32000, inStock: true, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF56BqUa8LCSi0tJBcZXf_ex3qKKiInW-Z6iHrAX501vgtpUE2qUmbWp0&s=10', description: '10 inch screen, 64GB storage, parhai aur drawing ke liye.' },
+  { id: 5, name: 'Keyboard', price: 2500, inStock: true, image: 'https://static.webx.pk/files/4059/Images/k-250-graphite-top-view-2-us-intl-4059-0-130126083506601.webp', description: 'Mechanical keyboard with RGB lights.' },
+  { id: 6, name: 'Mouse', price: 1200, inStock: false, image: 'https://upload.wikimedia.org/wikipedia/commons/2/22/3-Tasten-Maus_Microsoft.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original', description: 'Wireless optical mouse, 1600 DPI.' },
+]
