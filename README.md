@@ -1,16 +1,36 @@
-# React + Vite
+# Product Store (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A product store front end built with React, Vite, and React Router. It connects to a separate Express + MongoDB back end (`product-api`).
 
-Currently, two official plugins are available:
+## Features
+- Home, Products, Product Detail, New Product, About, and 404 pages
+- Product list with images, prices, and stock status
+- Form to add a new product
+- Error boundary to catch rendering errors
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
+React, Vite, React Router, JavaScript (ES6+)
 
-## React Compiler
+## Run locally
+1. Install the packages:
+   ```bash
+   npm install
+   ```
+2. Create a `.env` file in the project root:
+   ```
+   VITE_API_KEY=your-api-key
+   ```
+3. Start the back end (`product-api`) on port 3000.
+4. Start the front end:
+   ```bash
+   npm run dev
+   ```
+5. Open http://localhost:5173
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project structure
+- `src/pages/`: full pages
+- `src/components/`: reusable pieces (Navbar, ProductCard, ErrorBoundary)
+- `src/api/config.js`: back end address and API key
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Author
+Suleman Ahmed
