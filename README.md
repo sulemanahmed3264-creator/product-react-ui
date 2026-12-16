@@ -1,36 +1,31 @@
-# Product Store (React)
+# Product Store (React Frontend)
 
-A product store front end built with React, Vite, and React Router. It connects to a separate Express + MongoDB back end (`product-api`).
+React + Vite frontend jo Express/MongoDB API (product-api) se judta hai.
 
 ## Features
-- Home, Products, Product Detail, New Product, About, and 404 pages
-- Product list with images, prices, and stock status
-- Form to add a new product
-- Error boundary to catch rendering errors
+- 3+ routes: Home, Products, Product Detail (`/products/:id`), About, Naya Product
+- Reusable components (ProductCard, Navbar, Clock)
+- Hooks: useState, useEffect, useRef
+- Live search aur stock filter
+- API integration (fetch) with loading aur error states
+- Naya product add karne ka form (validation ke saath)
+- Error Boundary aur responsive layout
 
-## Tech stack
-React, Vite, React Router, JavaScript (ES6+)
+## Tech Stack
+React, Vite, React Router, Express, MongoDB
 
-## Run locally
-1. Install the packages:
-   ```bash
-   npm install
-   ```
-2. Create a `.env` file in the project root:
-   ```
-   VITE_API_KEY=your-api-key
-   ```
-3. Start the back end (`product-api`) on port 3000.
-4. Start the front end:
-   ```bash
-   npm run dev
-   ```
-5. Open http://localhost:5173
+## Setup
+1. `npm install`
+2. `.env` file banayen:
+   VITE_API_URL=http://localhost:3000/api/products
+   VITE_API_KEY=your_api_key
+3. `npm run dev`
 
-## Project structure
-- `src/pages/`: full pages
-- `src/components/`: reusable pieces (Navbar, ProductCard, ErrorBoundary)
-- `src/api/config.js`: back end address and API key
+Backend (product-api) pehle chalana zaroori hai.
+
+## Live Demo
+Frontend: <deployment link>
+Backend API: <api link>
 
 ## Author
-Suleman Ahmed
+SULEMAN AHMED
