@@ -39,3 +39,22 @@
     justify-content: center;
   }
 }
+.nav-user {
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 0 0.5rem;
+}
+
+.nav-logout {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+
+.nav-logout:hover {
+  background: #fff;
+  color: #2979ff;
+}

@@ -157,3 +157,38 @@ body:has(.dark) {
     font-size: 24px;
   }
 }
+.auth-form {
+  max-width: 380px;
+  margin: 2rem auto;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.auth-form input {
+  padding: 0.5rem;
+}
+
+.auth-error {
+  background: #fde8e8;
+  color: #b42318;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+.btn-danger {
+  background: #d92d20;
+  margin-top: 1rem;
+}
+
+.btn-danger:hover {
+  background: #b42318;
+}

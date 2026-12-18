@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { API_URL } from '../api/config'
+import { useAuth } from '../context/AuthContext'
 
 function NewProduct() {
   const navigate = useNavigate()
+  const { token, logout } = useAuth()
 
   const [form, setForm] = useState({
     name: '',
@@ -43,9 +45,7 @@ function NewProduct() {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          ...(import.meta.env.VITE_API_KEY && {
-            'x-api-key': import.meta.env.VITE_API_KEY,
-          }),
+          Authorization: `Bearer ${token}`,
         },
         body: JSON.stringify({
           name: form.name.trim(),
@@ -56,6 +56,14 @@ function NewProduct() {
       })
 
       const json = await response.json()
+
+      // 401: token nahi, ghalat ya expire. Logout karo aur login par bhejo
+      if (response.status === 401) {
+        logout()
+        navigate('/login', { replace: true })
+        return
+      }
+
       if (!response.ok) {
         throw new Error(json.message || `Server error: ${response.status}`)
       }
